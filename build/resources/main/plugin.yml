@@ -1,0 +1,16 @@
+name: Handy
+version: '1.0-SNAPSHOT'
+main: dev.laxmanwe.handy.Handy
+api-version: '1.21'
+description: laxmanwe'nin hükmettiği bloklardan oluşan koruyucu el
+
+commands:
+  handy:
+    description: Handy'yi kontrol et
+    usage: /handy [spawn|despawn|release|status]
+    permission: handy.use
+
+permissions:
+  handy.use:
+    description: Handy komutlarini kullanma izni
+    default: true
